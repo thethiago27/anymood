@@ -19,7 +19,7 @@ const MySpace = () => {
 
   return (
     <Layout>
-      <Container>
+      <Container data-testid="my-space">
         <ProfileHeader />
         <PersonalUrlContainer />
       </Container>
