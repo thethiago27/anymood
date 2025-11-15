@@ -1,7 +1,17 @@
 import "@testing-library/jest-dom";
 import { render, screen } from "@testing-library/react";
 import ProfileHeader from ".";
-import React from "react";
+
+jest.mock("@/hooks/useAuth", () => ({
+  useAuth: () => ({
+    user: {
+      user: {
+        photoURL: "https://example.com/avatar.png",
+        displayName: "John Doe",
+      },
+    },
+  }),
+}));
 
 describe("Profile Header Component", () => {
   it("Should render the Profile Header Component", () => {
